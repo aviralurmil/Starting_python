@@ -1,0 +1,15 @@
+a={}
+
+n=input("enter ur name:")
+l=input('enter ur fav language:')
+a.update({n: l})
+n=input("enter ur name:")
+l=input('enter ur fav language:')
+a.update({n: l})
+n=input("enter ur name:")
+l=input('enter ur fav language:')
+a.update({n: l})
+n=input("enter ur name:")
+l=input('enter ur fav language:')
+a.update({n: l})
+print(a)
